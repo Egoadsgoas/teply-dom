@@ -1,0 +1,15 @@
+.runtime/
+node_modules/
+.env
+*.log
+*.tmp
+
+# Temporary render/debug files
+docs/public*.html
+docs/docx_render/
+docs/pptx_preview/
+
+# Local publish staging
+github-publish/
+deploy/infinityfree-upload/
+

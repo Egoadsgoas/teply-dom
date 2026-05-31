@@ -1,0 +1,11 @@
+[
+    {
+        "id": "usr_admin",
+        "login": "admin",
+        "email": "admin@teply-dom.local",
+        "name": "Администратор",
+        "role": "admin",
+        "passwordHash": "$2y$10$KzFcUpA2oYAvTxs18EWPZuYLX/aODSMj6Eysgg/hNSk64/h8C8Cli",
+        "createdAt": "2026-05-31T05:49:51+07:00"
+    }
+]

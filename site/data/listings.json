@@ -1,0 +1,156 @@
+[
+    {
+        "id": "lst_7c9bf41456d50dba",
+        "ownerId": "usr_admin",
+        "title": "1-комнатная квартира в Академгородке",
+        "type": "Квартира",
+        "dealType": "Продажа",
+        "priceRub": 6100000,
+        "district": "Октябрьский район",
+        "address": "ул. Киренского, 24",
+        "rooms": 1,
+        "area": 36.5,
+        "floor": 6,
+        "totalFloors": 12,
+        "description": "Светлая квартира рядом с университетом, остановками и зелёной зоной. Подходит для проживания или сдачи в аренду.",
+        "images": [
+            "assets/images/apartment-3.jpg"
+        ],
+        "status": "approved",
+        "moderationComment": "",
+        "createdAt": "2026-05-31T05:49:51+07:00",
+        "updatedAt": "2026-05-31T05:49:51+07:00"
+    },
+    {
+        "id": "lst_8f3b1a2c9d00aa01",
+        "ownerId": "usr_admin",
+        "title": "Светлая 2-комнатная квартира у Центрального парка",
+        "type": "Квартира",
+        "dealType": "Продажа",
+        "priceRub": 9350000,
+        "district": "Центральный район",
+        "address": "ул. Карла Маркса, 95",
+        "rooms": 2,
+        "area": 54.2,
+        "floor": 7,
+        "totalFloors": 16,
+        "description": "Аккуратная квартира с современной кухней, тёплой лоджией и видом на исторический центр Красноярска. Подходит для семьи или инвестиционной покупки под аренду.",
+        "images": [
+            "assets/images/apartment-1.jpg"
+        ],
+        "status": "approved",
+        "moderationComment": "",
+        "createdAt": "2026-05-31T05:49:51+07:00",
+        "updatedAt": "2026-05-31T05:49:51+07:00"
+    },
+    {
+        "id": "lst_90ec1d7b41bb4422",
+        "ownerId": "usr_admin",
+        "title": "Евро-трёшка с панорамными окнами на Взлётке",
+        "type": "Квартира",
+        "dealType": "Продажа",
+        "priceRub": 12800000,
+        "district": "Советский район",
+        "address": "ул. Авиаторов, 41",
+        "rooms": 3,
+        "area": 72.5,
+        "floor": 12,
+        "totalFloors": 25,
+        "description": "Просторная планировка, кухня-гостиная, две изолированные спальни и подземный паркинг. Рядом деловой центр, школы, кафе и остановки.",
+        "images": [
+            "assets/images/apartment-2.jpg"
+        ],
+        "status": "approved",
+        "moderationComment": "",
+        "createdAt": "2026-05-31T05:49:51+07:00",
+        "updatedAt": "2026-05-31T05:49:51+07:00"
+    },
+    {
+        "id": "lst_34bd2fd15a109003",
+        "ownerId": "usr_admin",
+        "title": "Уютная студия для аренды рядом с СФУ",
+        "type": "Квартира",
+        "dealType": "Аренда",
+        "priceRub": 38000,
+        "district": "Октябрьский район",
+        "address": "пр. Свободный, 79",
+        "rooms": 1,
+        "area": 28,
+        "floor": 5,
+        "totalFloors": 10,
+        "description": "Готовая к проживанию студия с мебелью, техникой и быстрым интернетом. Удобный вариант для студента или молодого специалиста.",
+        "images": [
+            "assets/images/apartment-3.jpg"
+        ],
+        "status": "approved",
+        "moderationComment": "",
+        "createdAt": "2026-05-31T05:49:51+07:00",
+        "updatedAt": "2026-05-31T05:49:51+07:00"
+    },
+    {
+        "id": "lst_1a4009c2f6de9011",
+        "ownerId": "usr_admin",
+        "title": "Семейный дом с участком в Удачном",
+        "type": "Дом",
+        "dealType": "Продажа",
+        "priceRub": 21600000,
+        "district": "Октябрьский район",
+        "address": "мкр. Удачный, ул. Лесная, 18",
+        "rooms": 5,
+        "area": 168,
+        "floor": 1,
+        "totalFloors": 2,
+        "description": "Тёплый дом из современных материалов, просторная терраса, гараж и благоустроенный участок. До центра можно доехать примерно за 25 минут.",
+        "images": [
+            "assets/images/house-1.jpg"
+        ],
+        "status": "approved",
+        "moderationComment": "",
+        "createdAt": "2026-05-31T05:49:51+07:00",
+        "updatedAt": "2026-05-31T05:49:51+07:00"
+    },
+    {
+        "id": "lst_64f2aa081bca7705",
+        "ownerId": "usr_admin",
+        "title": "Квартира с дизайнерской кухней на правом берегу",
+        "type": "Квартира",
+        "dealType": "Продажа",
+        "priceRub": 7850000,
+        "district": "Кировский район",
+        "address": "ул. Вавилова, 31",
+        "rooms": 2,
+        "area": 47.8,
+        "floor": 4,
+        "totalFloors": 9,
+        "description": "Свежий ремонт, встроенная техника, тихий двор и вся инфраструктура в шаговой доступности. Документы готовы к сделке.",
+        "images": [
+            "assets/images/apartment-4.jpg"
+        ],
+        "status": "approved",
+        "moderationComment": "",
+        "createdAt": "2026-05-31T05:49:51+07:00",
+        "updatedAt": "2026-05-31T05:49:51+07:00"
+    },
+    {
+        "id": "lst_20ccdd92e8215506",
+        "ownerId": "usr_admin",
+        "title": "Таунхаус для большой семьи в Покровке",
+        "type": "Дом",
+        "dealType": "Продажа",
+        "priceRub": 18400000,
+        "district": "Центральный район",
+        "address": "ул. Караульная, 52",
+        "rooms": 4,
+        "area": 126,
+        "floor": 1,
+        "totalFloors": 2,
+        "description": "Формат городского дома: собственный вход, два уровня, гардеробная, кабинет и место для семейных вечеров. Рядом детский сад и магазины.",
+        "images": [
+            "assets/images/house-2.jpg"
+        ],
+        "status": "approved",
+        "moderationComment": "",
+        "createdAt": "2026-05-31T05:49:51+07:00",
+        "updatedAt": "2026-05-31T05:49:51+07:00"
+    }
+]
